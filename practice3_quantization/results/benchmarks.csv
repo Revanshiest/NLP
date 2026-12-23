@@ -1,0 +1,4 @@
+﻿,bits,model_size_mb,compression_vs_fp16,gpu_allocated_mb,tokens_per_sec,avg_latency_sec,total_new_tokens,perplexity,quality_accuracy,correct_answers,load_sec,ppl_eval_sec
+FP16,16,3087.4,1.0,3088.4,17.44,0.478,50,5.967,0.667,4/6,7.07,0.23
+INT8,8,2012.2,1.53,2086.0,8.23,0.952,47,6.139,0.667,4/6,9.86,0.53
+INT4,4,1240.4,2.49,1259.4,4.54,2.017,55,17.702,0.5,3/6,11.15,0.9

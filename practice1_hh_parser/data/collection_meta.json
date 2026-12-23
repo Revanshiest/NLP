@@ -1,0 +1,122 @@
+{
+  "collected_at": "2026-12-23T17:47:40+06:00",
+  "source": "HTML hh.ru (browser User-Agent); официальное API требует токен",
+  "queries": [
+    "python",
+    "data scientist",
+    "аналитик данных",
+    "machine learning",
+    "nlp",
+    "тестировщик"
+  ],
+  "pages_per_query": 2,
+  "area": 1,
+  "search_pages_requested": 12,
+  "search_pages_ok": 12,
+  "search_errors": [],
+  "cards_parsed": 229,
+  "pages": [
+    {
+      "query": "python",
+      "page": 0,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=python&area=1&page=0"
+    },
+    {
+      "query": "python",
+      "page": 1,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=python&area=1&page=1"
+    },
+    {
+      "query": "data scientist",
+      "page": 0,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=data+scientist&area=1&page=0"
+    },
+    {
+      "query": "data scientist",
+      "page": 1,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=data+scientist&area=1&page=1"
+    },
+    {
+      "query": "аналитик данных",
+      "page": 0,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85&area=1&page=0"
+    },
+    {
+      "query": "аналитик данных",
+      "page": 1,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85&area=1&page=1"
+    },
+    {
+      "query": "machine learning",
+      "page": 0,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=machine+learning&area=1&page=0"
+    },
+    {
+      "query": "machine learning",
+      "page": 1,
+      "cards": 9,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=machine+learning&area=1&page=1"
+    },
+    {
+      "query": "nlp",
+      "page": 0,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=nlp&area=1&page=0"
+    },
+    {
+      "query": "nlp",
+      "page": 1,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=nlp&area=1&page=1"
+    },
+    {
+      "query": "тестировщик",
+      "page": 0,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA&area=1&page=0"
+    },
+    {
+      "query": "тестировщик",
+      "page": 1,
+      "cards": 20,
+      "final_url": "https://omsk.hh.ru/search/vacancy?text=%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA&area=1&page=1"
+    }
+  ],
+  "links_per_query": {
+    "python": 40,
+    "data scientist": 40,
+    "аналитик данных": 40,
+    "machine learning": 29,
+    "nlp": 40,
+    "тестировщик": 40
+  },
+  "unique_links": 229,
+  "details_requested": 140,
+  "details_ok": 140,
+  "details_failed": 0,
+  "failures": [],
+  "search_concurrency": 3,
+  "detail_concurrency": 2,
+  "detail_batch_size": 25,
+  "detail_batches": 6,
+  "detail_attempts": 1,
+  "captcha_encounters": 0,
+  "thread_pool_workers": 6,
+  "polite_delay_sec": [
+    0.6,
+    1.0
+  ],
+  "timings_sec": {
+    "search": 7.08,
+    "details": 125.09,
+    "total": 145.83,
+    "preprocess": 1.66
+  }
+}

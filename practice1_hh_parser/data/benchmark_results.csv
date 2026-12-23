@@ -1,0 +1,4 @@
+﻿mode,workers,n_urls,delay_s,seconds,pages_ok,status,error,speedup_vs_sequential
+sequential,1,10,0.05,10.86,10,ok,,1.0
+threads,4,10,0.05,2.99,10,ok,,3.63
+asyncio,5,10,0.05,1.965,10,ok,,5.53

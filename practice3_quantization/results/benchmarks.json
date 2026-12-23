@@ -1,0 +1,186 @@
+{
+  "benchmarks": {
+    "FP16": {
+      "bits": 16,
+      "replaced_linear_layers": 0,
+      "load_sec": 7.07,
+      "model_size_mb": 3087.4,
+      "gpu_allocated_mb": 3088.4,
+      "generation_total_sec": 2.867,
+      "total_new_tokens": 50,
+      "avg_latency_sec": 0.478,
+      "tokens_per_sec": 17.44,
+      "perplexity": 5.967,
+      "ppl_eval_sec": 0.23,
+      "quality_accuracy": 0.667,
+      "correct_answers": "4/6",
+      "compression_vs_fp16": 1.0
+    },
+    "INT8": {
+      "bits": 8,
+      "replaced_linear_layers": 197,
+      "load_sec": 9.86,
+      "model_size_mb": 2012.2,
+      "gpu_allocated_mb": 2086.0,
+      "generation_total_sec": 5.709,
+      "total_new_tokens": 47,
+      "avg_latency_sec": 0.952,
+      "tokens_per_sec": 8.23,
+      "perplexity": 6.139,
+      "ppl_eval_sec": 0.53,
+      "quality_accuracy": 0.667,
+      "correct_answers": "4/6",
+      "compression_vs_fp16": 1.53
+    },
+    "INT4": {
+      "bits": 4,
+      "replaced_linear_layers": 197,
+      "load_sec": 11.15,
+      "model_size_mb": 1240.4,
+      "gpu_allocated_mb": 1259.4,
+      "generation_total_sec": 12.103,
+      "total_new_tokens": 55,
+      "avg_latency_sec": 2.017,
+      "tokens_per_sec": 4.54,
+      "perplexity": 17.702,
+      "ppl_eval_sec": 0.9,
+      "quality_accuracy": 0.5,
+      "correct_answers": "3/6",
+      "compression_vs_fp16": 2.49
+    }
+  },
+  "answers": {
+    "FP16": [
+      {
+        "question": "Назови столицу Франции. Ответь одним словом.",
+        "reference": "Париж",
+        "answer": "Париж",
+        "correct": true,
+        "new_tokens": 4
+      },
+      {
+        "question": "Сколько будет 17 + 25? Ответь только числом.",
+        "reference": "42",
+        "answer": "42",
+        "correct": true,
+        "new_tokens": 3
+      },
+      {
+        "question": "Назови химический символ золота. Ответь одним словом.",
+        "reference": "Au",
+        "answer": "Au",
+        "correct": true,
+        "new_tokens": 2
+      },
+      {
+        "question": "Кто написал роман «Война и мир»? Ответь именем и фамилией.",
+        "reference": "Лев Толстой",
+        "answer": "Роман \"Война и Мир\" был написан польским писателем Львом Толстым.",
+        "correct": false,
+        "new_tokens": 32
+      },
+      {
+        "question": "Какой газ преобладает в атмосфере Земли? Ответь одним словом.",
+        "reference": "Азот",
+        "answer": "Ниагертина",
+        "correct": false,
+        "new_tokens": 7
+      },
+      {
+        "question": "Сколько дней в неделе? Ответь числом.",
+        "reference": "7",
+        "answer": "7",
+        "correct": true,
+        "new_tokens": 2
+      }
+    ],
+    "INT8": [
+      {
+        "question": "Назови столицу Франции. Ответь одним словом.",
+        "reference": "Париж",
+        "answer": "Париж",
+        "correct": true,
+        "new_tokens": 4
+      },
+      {
+        "question": "Сколько будет 17 + 25? Ответь только числом.",
+        "reference": "42",
+        "answer": "42",
+        "correct": true,
+        "new_tokens": 3
+      },
+      {
+        "question": "Назови химический символ золота. Ответь одним словом.",
+        "reference": "Au",
+        "answer": "Au",
+        "correct": true,
+        "new_tokens": 2
+      },
+      {
+        "question": "Кто написал роман «Война и мир»? Ответь именем и фамилией.",
+        "reference": "Лев Толстой",
+        "answer": "Роман \"Война и Мир\" был написан в 1869 году Александром Пушкиным.",
+        "correct": false,
+        "new_tokens": 29
+      },
+      {
+        "question": "Какой газ преобладает в атмосфере Земли? Ответь одним словом.",
+        "reference": "Азот",
+        "answer": "Ниагертина",
+        "correct": false,
+        "new_tokens": 7
+      },
+      {
+        "question": "Сколько дней в неделе? Ответь числом.",
+        "reference": "7",
+        "answer": "7",
+        "correct": true,
+        "new_tokens": 2
+      }
+    ],
+    "INT4": [
+      {
+        "question": "Назови столицу Франции. Ответь одним словом.",
+        "reference": "Париж",
+        "answer": "PARIS",
+        "correct": false,
+        "new_tokens": 3
+      },
+      {
+        "question": "Сколько будет 17 + 25? Ответь только числом.",
+        "reference": "42",
+        "answer": "42",
+        "correct": true,
+        "new_tokens": 3
+      },
+      {
+        "question": "Назови химический символ золота. Ответь одним словом.",
+        "reference": "Au",
+        "answer": "Au",
+        "correct": true,
+        "new_tokens": 2
+      },
+      {
+        "question": "Кто написал роман «Война и мир»? Ответь именем и фамилией.",
+        "reference": "Лев Толстой",
+        "answer": "Автор романа \"Война и Мир\" - это пьехистолог Василинос (Федотин). Его жена",
+        "correct": false,
+        "new_tokens": 32
+      },
+      {
+        "question": "Какой газ преобладает в атмосфере Земли? Ответь одним словом.",
+        "reference": "Азот",
+        "answer": "Оxygen (Air)",
+        "correct": false,
+        "new_tokens": 6
+      },
+      {
+        "question": "Сколько дней в неделе? Ответь числом.",
+        "reference": "7",
+        "answer": "Ответь числом: 7",
+        "correct": true,
+        "new_tokens": 9
+      }
+    ]
+  }
+}

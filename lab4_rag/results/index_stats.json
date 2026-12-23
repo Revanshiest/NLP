@@ -1,0 +1,15 @@
+{
+  "n_articles": 142,
+  "n_chapters": 9,
+  "n_preamble_paragraphs": 15,
+  "n_appendix_paragraphs": 20,
+  "n_chunks": 246,
+  "chunk_len_min": 71,
+  "chunk_len_mean": 561.8,
+  "chunk_len_max": 947,
+  "unique_articles_in_chunks": 144,
+  "embedding_sec": 3.66,
+  "collection_count": 246,
+  "embedding_dim": 1024,
+  "chroma_dir": "C:\\Users\\Egor\\Desktop\\NLP\\NLP\\lab4_rag\\storage\\chroma"
+}

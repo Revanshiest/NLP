@@ -1,0 +1,72 @@
+{
+  "attention": {
+    "RNN": {
+      "accuracy": 0.8941050946919178,
+      "macro_precision": 0.7154166641154974,
+      "macro_recall": 0.7478648318853074,
+      "macro_f1": 0.7241293878085562,
+      "weighted_f1": 0.8959350956240696,
+      "test_loss": 0.5709696358030527,
+      "best_epoch": 8,
+      "elapsed_sec": 16.305914878845215,
+      "n_params": 572363
+    },
+    "LSTM": {
+      "accuracy": 0.908508935716191,
+      "macro_precision": 0.7663131991095289,
+      "macro_recall": 0.860488683018232,
+      "macro_f1": 0.803582558846206,
+      "weighted_f1": 0.9105614423309834,
+      "test_loss": 0.3976564150105861,
+      "best_epoch": 7,
+      "elapsed_sec": 17.726678609848022,
+      "n_params": 660683
+    },
+    "GRU": {
+      "accuracy": 0.9101093624966657,
+      "macro_precision": 0.7724570976708995,
+      "macro_recall": 0.8656089240767464,
+      "macro_f1": 0.8103022836588807,
+      "weighted_f1": 0.9111516998880876,
+      "test_loss": 0.363887145888745,
+      "best_epoch": 5,
+      "elapsed_sec": 12.83928394317627,
+      "n_params": 631243
+    }
+  },
+  "baseline_lab2": {
+    "RNN": {
+      "accuracy": 0.9021072285942918,
+      "macro_precision": 0.7491952625948399,
+      "macro_recall": 0.8038124297611478,
+      "macro_f1": 0.7693366092855248,
+      "weighted_f1": 0.9046615810545475,
+      "test_loss": 0.5230644697442186,
+      "best_epoch": 13,
+      "elapsed_sec": 19.55597233772278,
+      "n_params": 564171
+    },
+    "LSTM": {
+      "accuracy": 0.9162443318218192,
+      "macro_precision": 0.8109059866448095,
+      "macro_recall": 0.8450784975799689,
+      "macro_f1": 0.8202958775969856,
+      "weighted_f1": 0.9163886409721158,
+      "test_loss": 0.40829282080087387,
+      "best_epoch": 7,
+      "elapsed_sec": 13.105412721633911,
+      "n_params": 652491
+    },
+    "GRU": {
+      "accuracy": 0.9154441184315818,
+      "macro_precision": 0.811836549943063,
+      "macro_recall": 0.8491397574003943,
+      "macro_f1": 0.8225143603172109,
+      "weighted_f1": 0.9158957173195927,
+      "test_loss": 0.40400957510324437,
+      "best_epoch": 6,
+      "elapsed_sec": 11.624749422073364,
+      "n_params": 623051
+    }
+  }
+}

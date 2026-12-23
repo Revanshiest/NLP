@@ -1,0 +1,10 @@
+{
+  "suffix_loss": 2.679575715662742,
+  "suffix_perplexity": 14.57890638183608,
+  "eval_stories": 40,
+  "eval_tokens": 3520,
+  "best_val_loss": 2.7417190790176393,
+  "best_val_perplexity": 15.513631344406367,
+  "train_time_min": 1.8933998465538024,
+  "n_params": 2193536
+}

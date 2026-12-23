@@ -1,0 +1,17 @@
+# Пакеты, установленные в venv (Python 3.10.9): 
+#   .\venv\Scripts\python.exe -m pip install -r NLP\tech\requirements.txt
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+nltk
+jupyter
+ipykernel
+tqdm
+regex
+pymorphy3
+
+# Дополнительно из глобального окружения Python 3.10 (подключены через .pth, не скачивались):
+#   torch==2.5.1+cu124, torchvision, torchaudio, transformers==4.46.3,
+#   sentence-transformers, sentencepiece

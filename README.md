@@ -17,6 +17,19 @@
 
 Данные: `data/Petitions.csv` (просьбы жильцов, 59 889 обращений), `data/R5clean.csv`, `data/K8clean.csv`; `lab3/data/` (TinyStories train-фрагмент 20 МБ + valid), `lab4_rag/data/` (Конституция РФ `.docx`, чанки), `practice4_topic_modeling/data/` (MLSUM ru train/test parquet).
 
+## Пояснения к коду для защиты
+
+В каждой папке лежит подробный `CODE_EXPLANATION.md`: идеи и математика, разбор кода по ячейкам, все аргументы функций и форм тензоров, фактические результаты, подводные камни, вопросы преподавателя с ответами и краткая шпаргалка.
+
+- [lab1/CODE_EXPLANATION.md](lab1/CODE_EXPLANATION.md) — PyTorch MLP (регрессия R5, классификация K8) и Word2Vec (CBoW, SkipGram);
+- [lab2/CODE_EXPLANATION.md](lab2/CODE_EXPLANATION.md) — RNN / LSTM / GRU и собственный GRU-блок;
+- [lab3/CODE_EXPLANATION.md](lab3/CODE_EXPLANATION.md) — GPT на TinyStories (BPE, causal attention, обучение, генерация);
+- [lab4_rag/CODE_EXPLANATION.md](lab4_rag/CODE_EXPLANATION.md) — RAG по Конституции РФ (`rag_core.py`, FastAPI, Streamlit, guardrail);
+- [practice1_hh_parser/CODE_EXPLANATION.md](practice1_hh_parser/CODE_EXPLANATION.md) — асинхронный и многопоточный парсинг hh.ru;
+- [practice2_attention/CODE_EXPLANATION.md](practice2_attention/CODE_EXPLANATION.md) — attention-слой для RNN/LSTM/GRU;
+- [practice3_quantization/CODE_EXPLANATION.md](practice3_quantization/CODE_EXPLANATION.md) — квантование LLM FP16 / INT8 / INT4;
+- [practice4_topic_modeling/CODE_EXPLANATION.md](practice4_topic_modeling/CODE_EXPLANATION.md) — тематическое моделирование MLSUM (LDA, NMF, SVD/LSA).
+
 ---
 
 ## Лабораторная работа №1 (выполнена ранее)

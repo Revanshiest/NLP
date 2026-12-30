@@ -8,7 +8,7 @@
 |---|---|---|
 | `lab1/` | ЛР1. Полносвязные сети (R5, K8) + собственная реализация Word2Vec (CBoW, SkipGram) | `lab1/01_pytorch_mlp.ipynb`, `lab1/02_word2vec.ipynb` |
 | `lab2/` | ЛР2. Классификация текстов с RNN / LSTM / GRU + собственный GRU-блок | `lab2/02_rnn_text_classification.ipynb` |
-| `lab3/` | ЛР3. Decoder-only GPT на TinyStories | `lab3/03_gpt_tinystories.ipynb` |
+| `lab3/` | ЛР3. Decoder-only GPT на TinyStories | `lab3/03_gpt_tinystories.ipynb`; песочница с готовой моделью — `lab3/04_gpt_playground.ipynb` |
 | `lab4_rag/` | ЛР4. RAG-система по Конституции РФ + FastAPI + Streamlit | `lab4_rag/lab4_rag.ipynb` |
 | `practice1_hh_parser/` | Практика 1. Асинхронный/многопоточный парсинг hh.ru | `practice1_hh_parser/practice1_hh_parser.ipynb` |
 | `practice2_attention/` | Практика 2. Attention в RNN/LSTM/GRU | `practice2_attention/practice2_attention.ipynb` |

@@ -121,7 +121,7 @@
       0.00025
     ],
     "best_epoch": 13,
-    "elapsed_sec": 19.55597233772278
+    "elapsed_sec": 19.24854564666748
   },
   "LSTM": {
     "epoch": [
@@ -209,7 +209,7 @@
       0.0005
     ],
     "best_epoch": 7,
-    "elapsed_sec": 13.105412721633911
+    "elapsed_sec": 13.18936276435852
   },
   "GRU": {
     "epoch": [
@@ -291,7 +291,7 @@
       0.0005
     ],
     "best_epoch": 6,
-    "elapsed_sec": 11.624749422073364
+    "elapsed_sec": 11.38931155204773
   },
   "CustomGRU": {
     "epoch": [
@@ -373,6 +373,6 @@
       0.0005
     ],
     "best_epoch": 6,
-    "elapsed_sec": 152.3671360015869
+    "elapsed_sec": 143.88268995285034
   }
 }

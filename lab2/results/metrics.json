@@ -8,7 +8,7 @@
       "weighted_f1": 0.9046615810545475,
       "test_loss": 0.5230644697442186,
       "best_epoch": 13,
-      "elapsed_sec": 19.55597233772278,
+      "elapsed_sec": 19.24854564666748,
       "n_params": 564171
     },
     "LSTM": {
@@ -19,7 +19,7 @@
       "weighted_f1": 0.9163886409721158,
       "test_loss": 0.40829282080087387,
       "best_epoch": 7,
-      "elapsed_sec": 13.105412721633911,
+      "elapsed_sec": 13.18936276435852,
       "n_params": 652491
     },
     "GRU": {
@@ -30,7 +30,7 @@
       "weighted_f1": 0.9158957173195927,
       "test_loss": 0.40400957510324437,
       "best_epoch": 6,
-      "elapsed_sec": 11.624749422073364,
+      "elapsed_sec": 11.38931155204773,
       "n_params": 623051
     },
     "CustomGRU": {
@@ -41,7 +41,7 @@
       "weighted_f1": 0.9158301138939996,
       "test_loss": 0.4055606287681252,
       "best_epoch": 6,
-      "elapsed_sec": 152.3671360015869,
+      "elapsed_sec": 143.88268995285034,
       "n_params": 623051
     }
   },
